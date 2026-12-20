@@ -89,3 +89,6 @@ src/
 - **Rule-Based Engine (No Paid LLM)**: The Budget Optimizer and Smart Assistant run deterministic local JavaScript algorithms without requiring any external API keys or subscriptions.
 - **LocalStorage Demo Auth**: User accounts, passwords, and Admin role switching are stored in browser `localStorage` for demonstration only and are not production-secure authentication.
 - **Simulated Group Ordering**: Campus Group Ordering operates locally in the browser without real-time multi-device sync.
+
+DEMO LINK:
+https://drive.google.com/file/d/1PTpyCOcOZ0LFpQh-FDX8HiockFYAPtuw/view?usp=sharing
